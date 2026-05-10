@@ -35,6 +35,7 @@
             this.姓名 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.年龄 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.课程 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.button3 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -105,11 +106,21 @@
             this.课程.Name = "课程";
             this.课程.Width = 150;
             // 
+            // button3
+            // 
+            this.button3.Location = new System.Drawing.Point(28, 369);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(126, 84);
+            this.button3.TabIndex = 3;
+            this.button3.Text = "button3";
+            this.button3.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1247, 782);
+            this.Controls.Add(this.button3);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.button1);
@@ -130,6 +141,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn 姓名;
         private System.Windows.Forms.DataGridViewTextBoxColumn 年龄;
         private System.Windows.Forms.DataGridViewTextBoxColumn 课程;
+        private System.Windows.Forms.Button button3;
     }
 }
 
